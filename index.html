@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#b65c56">
 <title>Una cita contigo, mi amor ♥</title>
+<script>
+(function(){var theme;try{theme=localStorage.getItem('cita-theme')}catch(e){}if(theme!=='dark'&&theme!=='light')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=theme;try{if(localStorage.getItem('cita-calm')==='true')document.documentElement.dataset.calm='true'}catch(e){}})();
+</script>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4dfd6;color:#553830;font-family:Georgia,serif;min-height:100vh;padding:30px 16px;background-image:radial-gradient(ellipse at top,#fff4e9,transparent 65%)}main{max-width:570px;margin:auto;position:relative;background:#fffbf5;border:1px solid #fff;border-radius:180px 180px 28px 28px;padding:62px 34px 32px;text-align:center;box-shadow:0 18px 60px #86463720;overflow:hidden}.eyebrow{font:11px/1.6 system-ui,sans-serif;text-transform:uppercase;letter-spacing:3px;color:#a76761}.seal{font-size:35px;color:#b45d59;margin:16px 0 8px;animation:beat 2.8s ease-in-out infinite}h1{font-weight:normal;font-style:italic;font-size:clamp(46px,10vw,68px);line-height:1.02;letter-spacing:-2px;margin:12px 0 18px;color:#a34e49}h1 span{display:block;font-size:.64em;margin-top:10px;letter-spacing:-1px}.intro{font-size:18px;line-height:1.7;margin:0 auto 22px;max-width:385px}.date{display:inline-block;border-top:1px solid #dcbbb0;border-bottom:1px solid #dcbbb0;padding:12px 22px;font:600 12px/1.5 system-ui,sans-serif;letter-spacing:2px;text-transform:uppercase}.love-note{color:#9b5c53;font-style:italic;line-height:1.7;margin:25px 0}.plans{text-align:left;margin:26px 0 28px}.plan{position:relative;padding:0 0 27px 35px;border-left:1px solid #e7c8bd;margin-left:10px}.plan:last-child{padding-bottom:0;border-color:transparent}.plan:before{content:'♥';position:absolute;left:-9px;top:0;color:#bc7671;background:#fffbf5;width:18px;text-align:center;font-size:16px}.time{font:600 10px/1.5 system-ui,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#b06d65}h2{font-size:23px;font-weight:normal;margin:7px 0}.details{font:14px/1.65 system-ui,sans-serif;color:#795c52;margin:0}.whisper{font-size:15px;font-style:italic;color:#a2685e;line-height:1.5;margin:8px 0 0}.cat{width:100%;max-width:290px;height:210px;object-fit:contain;mix-blend-mode:multiply;margin:0 auto;display:block}.question{font-size:25px;font-style:italic;margin:18px 0 10px}.closing{font:14px/1.7 system-ui,sans-serif;margin:0 auto 22px;max-width:340px}button{border:0;border-radius:50px;background:#aa5653;color:#fffaf4;font:600 15px system-ui,sans-serif;padding:17px 28px;cursor:pointer;box-shadow:0 7px 20px #aa565329;transition:transform .2s,background .2s}button:hover{transform:translateY(-2px);background:#914441}button:focus-visible{outline:3px solid #d39481;outline-offset:5px}.signature{font-size:15px;line-height:1.7;font-style:italic;margin:25px 0 0;color:#a2685e}dialog{width:calc(100% - 36px);max-width:400px;border:1px solid #e8c6bb;border-radius:28px;background:#fffbf5;color:#553830;text-align:center;padding:32px 24px;box-shadow:0 25px 100px #55383040}dialog::backdrop{background:#4e292771;backdrop-filter:blur(5px)}dialog h2{font-size:31px;color:#a34e49}dialog p{line-height:1.8}dialog .big{font-size:42px;color:#b45d59}.heart{position:fixed;pointer-events:none;color:#c16c73;z-index:10;bottom:-40px;animation:float var(--duration,6s) linear forwards}.hint{font:11px/1.6 system-ui,sans-serif;color:#9b7c70;margin-top:12px}.decor{color:#ce9c8d;font-size:13px;letter-spacing:10px;margin:26px 0 8px}@keyframes beat{50%{transform:scale(1.12)}}@keyframes float{to{transform:translate(var(--drift,30px),-110vh) rotate(25deg);opacity:0}}@media(max-width:400px){main{padding:48px 24px 28px;border-radius:135px 135px 24px 24px}.intro{font-size:17px}.date{padding:12px 9px;letter-spacing:1px}}@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}.heart{display:none}}
 
@@ -13,9 +16,31 @@
 @keyframes kissBurst{0%{transform:translate(-50%,-50%) scale(.2) rotate(0);opacity:0}12%{opacity:1}75%{opacity:1}100%{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.3) rotate(var(--spin));opacity:0}}
 @keyframes messageFade{0%,100%{opacity:0}15%,80%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.kiss{animation:none!important;opacity:1}.kiss-message{animation:none!important}}
+
+:root{color-scheme:light}.display-controls{max-width:570px;margin:0 auto 18px;display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}.display-controls button{font:600 13px/1.4 system-ui,sans-serif;padding:11px 16px;min-height:44px;box-shadow:none;background:#ead2c8;color:#553830;border:1px solid #c7a299}.display-controls button:hover{background:#dfbfb2;transform:none}
+html[data-theme="dark"]{color-scheme:dark;background:#1c1a19}
+html[data-theme="dark"] body{background:#1c1a19;background-image:none;color:#ead9cf}
+html[data-theme="dark"] main,html[data-theme="dark"] dialog{background:#272321;color:#ead9cf;border-color:#51413b;box-shadow:none}
+html[data-theme="dark"] h1,html[data-theme="dark"] dialog h2,html[data-theme="dark"] .seal,html[data-theme="dark"] dialog .big{color:#e0aaa0}
+html[data-theme="dark"] .eyebrow,html[data-theme="dark"] .time,html[data-theme="dark"] .love-note,html[data-theme="dark"] .whisper,html[data-theme="dark"] .signature,html[data-theme="dark"] .hint{color:#cdb0a4}
+html[data-theme="dark"] .details{color:#d3bfb3}
+html[data-theme="dark"] .date,html[data-theme="dark"] .plan{border-color:#665047}
+html[data-theme="dark"] .plan:before{background:#272321;color:#d19891}
+html[data-theme="dark"] .cat{mix-blend-mode:normal;filter:brightness(.72) saturate(.8);border-radius:24px}
+html[data-theme="dark"] button{background:#774b4c;color:#f7e6dc;box-shadow:none}
+html[data-theme="dark"] button:hover{background:#895859}
+html[data-theme="dark"] .display-controls button{background:#302927;color:#ead9cf;border-color:#665047}
+html[data-theme="dark"] .display-controls button:hover{background:#443633}
+html[data-theme="dark"] .kiss-message{background:#302927f5;color:#ead9cf;box-shadow:none;border:1px solid #665047}
+html[data-theme="dark"] .heart,html[data-theme="dark"] .decor{color:#b88884}
+html[data-theme="dark"] .kiss{filter:brightness(.75)}
+html[data-theme="dark"] dialog::backdrop{background:#0f0d0cbb}
+html[data-calm="true"] .heart,html[data-calm="true"] .kiss{display:none}
+html[data-calm="true"] *,html[data-calm="true"] *:before{animation:none!important;transition:none!important}
 </style>
 </head>
 <body>
+<nav class="display-controls" aria-label="Opciones de lectura"><button id="theme-toggle" type="button">☾ Modo oscuro</button><button id="motion-toggle" type="button">♡ Pausar animaciones</button></nav>
 <main>
 <div class="eyebrow">Para mi persona favorita</div>
 <div class="seal" aria-hidden="true">♡</div>
@@ -74,6 +99,15 @@ document.getElementById('close').addEventListener('click',()=>{
   setTimeout(()=>{message.remove();kissBusy=false;},3700);
 });
 setInterval(()=>{if(!document.hidden)heart()},1700);
+})();
+</script>
+<script>
+(function(){
+var root=document.documentElement,toggle=document.getElementById('theme-toggle'),motion=document.getElementById('motion-toggle'),system=matchMedia('(prefers-color-scheme: dark)');
+function render(){var dark=root.dataset.theme==='dark',calm=root.dataset.calm==='true';toggle.textContent=dark?'☀ Modo claro':'☾ Modo oscuro';toggle.setAttribute('aria-label',dark?'Activar modo claro':'Activar modo oscuro');toggle.setAttribute('aria-pressed',String(dark));motion.textContent=calm?'♡ Activar animaciones':'♡ Pausar animaciones';motion.setAttribute('aria-pressed',String(calm));document.querySelector('meta[name="theme-color"]').setAttribute('content',dark?'#1c1a19':'#f4dfd6');}
+toggle.addEventListener('click',function(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('cita-theme',root.dataset.theme)}catch(e){}render()});
+motion.addEventListener('click',function(){root.dataset.calm=String(root.dataset.calm!=='true');try{localStorage.setItem('cita-calm',root.dataset.calm)}catch(e){}render()});
+system.addEventListener('change',function(e){var saved;try{saved=localStorage.getItem('cita-theme')}catch(err){}if(saved!=='dark'&&saved!=='light'){root.dataset.theme=e.matches?'dark':'light';render()}});render();
 })();
 </script>
 </body>
